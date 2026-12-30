@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="110"><filter id="weave"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" seed="12"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer></filter><rect width="110" height="110" filter="url(#weave)"/></svg>
